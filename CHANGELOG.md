@@ -13,6 +13,12 @@ labeled PRs.
 
 _release-drafter manages this section on every PR merge — do not edit by hand._
 
+## [1.1.6] - 2026-12-03
+
+- Project links now point at https://dryade.ai/docs/sdk/.
+- README explains what Dryade and the SDK are.
+- Lint and CI updates.
+
 ## [1.1.5] — 2026-05-26
 
 Initial public release. The SDK is the pure-contract package that Dryade

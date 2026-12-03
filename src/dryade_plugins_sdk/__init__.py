@@ -52,7 +52,7 @@ from dryade_plugins_sdk.plugin import (
 from dryade_plugins_sdk.route import Route, route
 from dryade_plugins_sdk.tool import Tool, tool
 
-__version__ = "1.1.5"
+__version__ = "1.1.6"
 __contract_version__ = 4  # SHA-256 + SHA3-256 dual hash
 
 __all__ = [
